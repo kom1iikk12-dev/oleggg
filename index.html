@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТРАГЕДІЯ! ФЕРМА ЗАЙЦІВ У ВОГНІ!</title>
+    <style>
+        /* 1. ЭФФЕКТЫ И ШРИФТЫ */
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes fire {
+            0% { text-shadow: 0 0 10px #f00, 0 0 20px #f00; }
+            50% { text-shadow: 0 0 20px #ff0, 0 0 40px #ff0; color: #ff4500; }
+            100% { text-shadow: 0 0 10px #f00, 0 0 20px #f00; }
+        }
+
+        body {
+            background-color: #1a0000; /* Темно-красный фон трагедии */
+            color: #ffffff;
+            font-family: "Impact", sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* 2. БЕГУЩАЯ СТРОКА */
+        .breaking-news {
+            background: #ff0000;
+            color: white;
+            padding: 10px 0;
+            font-size: 24px;
+            border-bottom: 5px solid yellow;
+            white-space: nowrap;
+        }
+
+        /* 3. ШАПКА */
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, #cc0000, #1a0000);
+        }
+
+        .emergency-label {
+            display: inline-block;
+            background: yellow;
+            color: black;
+            padding: 5px 20px;
+            font-size: 30px;
+            animation: blink 0.5s infinite;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 5rem;
+            margin: 0;
+            animation: fire 1s infinite;
+            text-transform: uppercase;
+        }
+
+        /* 4. ОСНОВНОЙ КОНТЕНТ (ТЕКСТ СЛЕВА, ФОТО СПРАВА) */
+        .container {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+            border: 2px solid #ff0000;
+            border-radius: 10px;
+        }
+
+        .news-text {
+            flex: 2;
+            text-align: left;
+        }
+
+        .news-text h2 {
+            color: yellow;
+            font-size: 2.5rem;
+            border-bottom: 3px solid red;
+        }
+
+        .news-text p {
+            font-size: 20px;
+            line-height: 1.5;
+            font-family: Arial, sans-serif;
+        }
+
+        .image-side {
+            flex: 1;
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            border: 8px solid white;
+            transform: rotate(-2deg); /* Эффект небрежной газеты */
+            box-shadow: 0 0 30px rgba(255,0,0,0.8);
+        }
+
+        .caption {
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* 5. КНОПКА ПОМОЩИ */
+        .help-button {
+            display: block;
+            width: 300px;
+            margin: 40px auto;
+            background: #00ff00;
+            color: black;
+            text-align: center;
+            padding: 20px;
+            font-size: 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 0 20px #00ff00;
+            transition: 0.3s;
+        }
+
+        .help-button:hover {
+            transform: scale(1.1);
+            background: #fff;
+        }
+
+        @media (max-width: 900px) {
+            .container { flex-direction: column; align-items: center; }
+            h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="breaking-news">
+        <marquee scrollamount="15">
+            УВАГА! ЕКСТРЕНИЙ ВИПУСК! ФЕРМА ЗАЙЦІВ ЗГОРІЛА ДОТЛА! ОЛЕГ ШЕВЧУК У ШОЦІ! ПЛАНЕТА В НЕБЕЗПЕЦІ! ЗАЙЦІ ЗАЛИШИЛИСЯ БЕЗ ДОМІВОК!
+        </marquee>
+    </div>
+
+    <div class="header">
+        <div class="emergency-label">ТЕРМІНОВО / BREAKING</div>
+        <h1>ЖАХЛИВА ПОЖЕЖА!</h1>
+    </div>
+
+    <div class="container">
+        <div class="news-text">
+            <h2>ОЛЕГ ШЕВЧУК: "Я ВІДДАВ ЇМ ВСЕ!"</h2>
+            <p>Сьогодні о 4-й ранку світ здригнувся від новини: знаменита заїча ферма під Києвом перетворилася на попіл. Власник ферми, легендарний **ОЛЕГ ШЕВЧУК**, ледве врятувався сам, намагаючись винести останню морквину з вогню.</p>
+            <p>Очевидці кажуть, що Олег кричав так голосно, що сусідні зайці за 50 кілометрів підняли вуха. Наразі він перебуває у стані "глибокого філософського відчаю" і відмовляється їсти навіть фуа-гра.</p>
+        </div>
+        <div class="image-side">
+            <img src="Gemini_Generated_Image_qu0lq8qu0lq8qu0l.png" alt="Олег Шевчук у відчаї">
+            <div class="caption">Фото: Олег Шевчук дивиться на попіл (ексклюзив)</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="image-side">
+            <img src="Gemini_Generated_Image_speqmzspeqmzspeq.png" alt="Заєць-погорілець">
+            <div class="caption">Фото: Заєць Василь шукає свій паспорт у вогні</div>
+        </div>
+        <div class="news-text">
+            <h2>ЗАЙЦІ-БЕЖЕНЦІ ВІДМОВЛЯЮТЬСЯ ВІД КАПУСТИ</h2>
+            <p>Більше 500 довговухих мешканців ферми тепер змушені жити в коробках з-під телевізорів. Психологи кажуть, що у зайців розвинувся ПТСР (Пост-Травматичний Страх Редиски).</p>
+            <p>Олег Шевчук закликає небайдужих приносити фен, щоб висушити тих, хто рятувався в калюжах, та морквяний сік для заспокоєння нервів.</p>
+        </div>
+    </div>
+
+    <a href="#" class="help-button">ДОПОМОГТИ ОЛЕГУ!</a>
+
+    <div style="text-align: center; padding: 20px; font-size: 10px; opacity: 0.5;">
+        *Даний сайт є художньою вигадкою. Жоден заєць (крім шоколадного) не постраждав. Олег Шевчук — молодець.
+    </div>
+
+</body>
+</html>
